@@ -1,0 +1,25 @@
+Họ tên: Nguyễn Quỳnh Chi
+Mã sinh viên: B26DTCN071
+Lớp: CNTT2
+Mã đề A
+
+Câu 1:
+- Vì dòng viết thiếu chữ css nên trang có chữ nhưng mất màu
+=> Viết lại dòng trên:  <link rel="stylesheet" href="css/style.css">
+- Nếu chỉ sửa màu trong Elements rồi tải lại, màu sẽ bị mất trở về như ban đầu
+- Muốn lưu lâu dài, em sửa trong code trong file style.css
+
+Câu 2
+- Đường dẫn kèm chuỗi truy vấn khi bấm Tìm là: /tim?q=anh+pho&buoi=sang
+<form action="/tim" method="get">
+<label for="q">Từ khóa</label>
+<input id="q" value="anh pho">
+<input type="radio" name="buoi" value="sang" checked>
+<input type="checkbox" name="tang" value="1">
+<button>Tìm</button>
+</form>
+
+Câu 3
+- Chữ A có màu teal vì code cho chữ A là .note { color: teal; }, trong đó color là để thay đổi màu chữ nên chữ A có màu teal
+- Chữ B có màu purple vì code cho chữ B là p { color: purple; }, trong đó color là màu chữ nên chữ B có màu chữ là màu purple
+- Chữ A đổi sang màu navy: .note { color: navy; }
